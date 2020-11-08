@@ -58,5 +58,22 @@ announcers:                            #Parent node congaing all the announcers.
         delay: 180                     #Player with 'groupname2' will receive announcement every 3 minutes instead of 1.
         limit: 50                      #Player with 'groupname2' will only see message from this announcer 50 times.
     required-worlds: world             #This announcer will only world if the player is in the world names 'world'(single property example). 
-
+  another-announcer:                   #Announcer name has to be unique.
+    message-name:                      #Message name from the 'messages.yml' file(multimessage example).
+    - 'test-message' 
+    - 'another-message'
+    - 'and-another-one'      
+    delay: 120                         #Announcer will send message every 120 seconds.
+    limit: 500                         #Since limit is 500 player will only see this announcer 500 times.
+    enabled: true                      #Its true so it means announcer is turned on.
+    prefix: true                       #Messages will show prefix since its set to true.
+    show-on-join: false                #Its false so the announcer will send messages when interval passes the delay.
+    random: true                       #It will pick random message from 3 above to display, if false it would go in order.
+    synced: false                      #Announcer will send messages to players when they is time for them too see them(not at the same time probably).
+    multilined: false                  #Since we use random there is no point to display all messages at once.
+    aligned-center: false              #Were using prefix so centered messages probably wont look nice.
+    show-groups-only: true             #Only the player with provided groups will see the message.
+    required-groups:                   #Nodes used as parent for groups(list example).
+    - groupname1:                      #Since its list `groupname1' inherits limit and delay from the announcer group.                    
+                                       #No world required property so the announcer will work in all worlds. 
 ```
