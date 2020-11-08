@@ -13,6 +13,8 @@ _You need to have Java 8 or higher in order for plugin to work properly._
 
 ## Building your first announcer
 
+### All possible modules
+
 First lets go over all of the possible fields you can use and what do they do.
 
 | Field name             | Required     | Default      | Description                                                                                    |
@@ -30,3 +32,31 @@ First lets go over all of the possible fields you can use and what do they do.
 | **show-groups-only**   | no           | false        | If true announcer will still show messages to players that dont have the rank <br>with the default limit and delay, if false only player with groups entered in `required-groups` will see them.                                                   |
 | **required-groups**    | no           | false        | Here you put group that can see the messages and there group limits and <br>delays, it can be used as a single property, list or a parent field.                                                                                                      |
 | **required-worlds**    | no           | false        | Here you can enter a single property or a list of the worlds in which the <br>announcer will work, if empty it will work in all worlds.                                                                                                              |   
+
+### Example announcer configs
+
+Heres how the announcers.yml file should look with a announcers using most of the features.
+```YAML
+announcers:                            #Parent node congaing all the announcers.
+  general-announcer:                   #Announcer name has to be unique.
+    message-name: 'test-message'       #Message name from the 'messages.yml' file(single message example).
+    delay: 60                          #Announcer will send message every 60 seconds.
+    limit: 0                           #Since limit is 0 it will means its unlimited.
+    enabled: true                      #Its true so it means announcer is turned on.
+    prefix: false                      #Messages wont show prefix since its set to false.
+    show-on-join: false                #Its false so the announcer will send messages when interval passes the delay.
+    random: false                      #If you have only one message in announcer this field is irrelevant.
+    synced: true                       #Announcer will send messages to everyone at same time.
+    multilined: false                  #If you have only one message in announcer this field is irrelevant.
+    aligned-center: true               #Messages will be centered and not aligned left like the rest the usual ones.
+    show-groups-only: false            #Even the player that dont have groups will see the messages.
+    required-groups:                   #Nodes used as parent for groups(parent example).
+      groupname1:                      #Configuration for `groupname1' group.
+        delay: 120                     #Player with 'groupname1' will receive announcement every 2 minutes instead of 1.
+        limit: 0                       #Player with 'groupname1' wont have limit on this announcer.
+      groupname2:                      #Configuration for 'groupname2' group.
+        delay: 180                     #Player with 'groupname2' will receive announcement every 3 minutes instead of 1.
+        limit: 50                      #Player with 'groupname2' will only see message from this announcer 50 times.
+    required-worlds: world             #This announcer will only world if the player is in the world names 'world'(single property example). 
+
+```
