@@ -38,6 +38,7 @@ First lets go over all of the possible fields you can use and what do they do. A
 Heres how the announcers.yml file should look with a announcers using most of the features.
 ```YAML
 announcers:                            #Parent node congaing all the announcers.
+
   general-announcer:                   #Announcer name has to be unique.
     message-name: 'test-message'       #Message name from the 'messages.yml' file(single message example).
     delay: 60                          #Announcer will send message every 60 seconds.
@@ -58,6 +59,7 @@ announcers:                            #Parent node congaing all the announcers.
         delay: 180                     #Player with 'groupname2' will receive announcement every 3 minutes instead of 1.
         limit: 50                      #Player with 'groupname2' will only see message from this announcer 50 times.
     required-worlds: world             #This announcer will only world if the player is in the world names 'world'(single property example). 
+
   another-announcer:                   #Announcer name has to be unique.
     message-name:                      #Message name from the 'messages.yml' file(multimessage example).
     - 'test-message' 
@@ -76,6 +78,7 @@ announcers:                            #Parent node congaing all the announcers.
     required-groups:                   #Nodes used as parent for groups(list example).
     - groupname1:                      #Since its list `groupname1' inherits limit and delay from the announcer group.                    
                                        #No world required property so the announcer will work in all worlds. 
+
   third-join-announcer:                #Announcer name has to be unique.
     message-name: 'join-message'       #Message name from the 'messages.yml' file(single message example).
     delay: 86400                       #Announcer will send message every 24 hours.
