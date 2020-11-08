@@ -1,8 +1,6 @@
-<h1 align="center" >Welcome to the Smart Announcers wiki!</h1>
 <p align="center">
-  <img src="https://i.gyazo.com/a50e3bd4c54ccc8e48e196b9a49bb0bd.png">
+  <img src="https://i.gyazo.com/39aff424262d12f5d45178371a7631c4.png">
 </p>
-
 
 Welcome to the Smart Announcers wiki! Here you can find full documentation of the plugin, outlining how to install, setup, configure and some additional things regarding Smart Announcers.  
 Before applying anything you read here make sure you have the latest version of the plugin since some of the information may not work on the outdated versions of the plugin.
