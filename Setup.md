@@ -15,7 +15,7 @@ _You need to have Java 8 or higher in order for plugin to work properly._
 
 ### All possible modules
 
-First lets go over all of the possible fields you can use and what do they do.
+First lets go over all of the possible fields you can use and what do they do. Also worth to mention that if announcer is missing some of the fields that are not required it will use the default ones for that announcer. The only 2 fields you need for announcer to work are `message-name` and `delay`.  
 
 | Field name             | Required     | Default      | Description                                                                                    |
 | :--------------------: | :----------: | :----------: | -----------------------------------------------------------------------------------------------|
