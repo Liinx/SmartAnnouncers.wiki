@@ -13,4 +13,4 @@
 * [**Configuration files**](https://github.com/Liinx/SmartAnnouncers/wiki/Configuration-files)
   * [Config](https://github.com/Liinx/SmartAnnouncers/blob/master/resources/config.yml)
   * [Messages](https://github.com/Liinx/SmartAnnouncers/blob/master/resources/messages.yml)
-  * [Menus](https://github.com/Liinx/SmartAnnouncers/blob/master/resources/menus.yml)
+  * [Announcers](https://github.com/Liinx/SmartAnnouncers/blob/master/resources/announcers.yml)
