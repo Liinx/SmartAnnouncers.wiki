@@ -76,4 +76,18 @@ announcers:                            #Parent node congaing all the announcers.
     required-groups:                   #Nodes used as parent for groups(list example).
     - groupname1:                      #Since its list `groupname1' inherits limit and delay from the announcer group.                    
                                        #No world required property so the announcer will work in all worlds. 
+  third-join-announcer:                #Announcer name has to be unique.
+    message-name: 'join-message'       #Message name from the 'messages.yml' file(single message example).
+    delay: 86400                       #Announcer will send message every 24 hours.
+    limit: 0                           #Since limit is 0 it will means its unlimited.
+    enabled: true                      #Its true so it means announcer is turned on.
+    prefix: false                      #Messages wont show prefix since its set to false.
+    show-on-join: true                 #Now the announcer will send this message when player joins but only once in the 24 hours.
+    random: false                      #If you have only one message in announcer this field is irrelevant.
+    synced: false                      #Has to be false since players join at different times.
+    multilined: false                  #If you have only one message in announcer this field is irrelevant.
+    aligned-center: true               #Messages will be centered and not aligned left like the rest the usual ones.
+    show-groups-only: true             #Only the player with provided groups will see the message.
+    required-groups: groupname1        #Only has one groups that inherits announcers limit and delay(single property example).
+                                       #No world required property so the announcer will work in all worlds. 
 ```
