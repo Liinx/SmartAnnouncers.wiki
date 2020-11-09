@@ -16,7 +16,7 @@ Discord link: [https://discord.gg/dmhJsrJ](https://discord.gg/dmhJsrJ)
 ### Bug or problems reporting
 
 If you have found an error or a bug make sure to check it is in fact being caused by Smart Announcers before reporting it!  
-Best place to report bugs would be using the [plugin issues tab](https://github.com/Liinx/SmartAnnouncers/issues).
+Best place to report bugs would be using the [plugin's GitHub issues tab](https://github.com/Liinx/SmartAnnouncers/issues).
 
 ### To-Do List
 
