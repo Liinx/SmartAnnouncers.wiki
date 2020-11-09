@@ -19,8 +19,8 @@ First lets go over all of the possible fields you can use and what do they do. A
 
 | Field name             | Required     | Default      | Description                                                                                    |
 | :--------------------: | :----------: | :----------: | -----------------------------------------------------------------------------------------------|
-| **message-name**       | yes          | null         | Used to enter message names(keys) that will bring linked message to <br>that key back to the announcer, you can put multiple message names here <br>in the form of a yaml list or just one as a single property.                                     |
-| **delay**              | yes          | -1           | Interval in seconds, it tells the announcer to send message every X second <br>you put there.       |
+| **message-name**       | yes          | null         | Used to enter message names(keys) that will bring linked message to <br>that key back to the announcer, you can put multiple message names <br>here in the form of a yaml list or just one as a single property.                                     |
+| **delay**              | yes          | -1           | Interval in seconds, it tells the announcer to send message every X <br>second you put there.       |
 | **limit**              | no           | 0(unlimited) | Sets the limit for the announcer meaning that announcer message can be <br>seen by player only X times you put there.                                                                                                                                    |
 | **enabled**            | no           | true         | If announcer is tuned on or off.                                                               |
 | **prefix**             | no           | false        | If true announcer messages will come with plugin prefix attached,                              |
