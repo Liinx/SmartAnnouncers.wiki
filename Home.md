@@ -22,6 +22,4 @@ Best place to report bugs would be using the [plugin's GitHub issues tab](https:
 
 * Add support for Bungeecord.
 * Add permission for each announcer.
-* Add version checker.
-* Add statistics.
 * Improve handling of join announcers.
